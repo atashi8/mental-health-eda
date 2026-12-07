@@ -3,7 +3,7 @@ library(tidyverse)
 library(corrplot)
 library(skimr)
 
-df <- read.csv("input/anxiety_depression_data.csv")
+df <- read.csv("mental_health_extended.csv")
 dim(df)
 summary(df)
 colSums(is.na(df))
